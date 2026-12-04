@@ -134,6 +134,10 @@ tasks.processResources {
 }
 
 tasks.withType<KotlinCompile> {
+    // Targets share the build directory, and two compat folders can hold the same file under the
+    // same relative path (26.2 and 26.3 do). Gradle then sees no source change between targets and
+    // incremental compilation drops McCompat; a changed input forces a full recompile instead.
+    inputs.property("mcTarget", mcTarget)
     compilerOptions {
         jvmTarget.set(JvmTarget.fromTarget(javaVersion))
     }
