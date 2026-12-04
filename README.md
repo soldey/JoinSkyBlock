@@ -3,7 +3,7 @@
 A small Fabric client mod: **Singleplayer** in the main menu becomes **Join SkyBlock**. One click
 connects to Hypixel and, once you are in the lobby, sends `/play skyblock` for you.
 
-Supports **Minecraft 26.1.x and 26.2**, with a separate jar per version - take the one matching
+Supports **Minecraft 26.1.x, 26.2 and 26.3**, with a separate jar per version - take the one matching
 your game. Needs Fabric Loader 0.19.3+, Fabric API and Fabric Language Kotlin; ModMenu is
 optional.
 

@@ -20,6 +20,7 @@ on:
         options:
           - '26.1'
           - '26.2'
+          - '26.3'
 
 permissions:
   contents: read
