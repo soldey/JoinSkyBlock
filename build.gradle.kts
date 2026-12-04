@@ -46,6 +46,14 @@ val mcTargets = mapOf(
         // No 26.2 build exists; the 26.1 one is listed for 26.2 as well.
         hypixelModApiFabric = "1.0.2+build.1+mc26.1",
     ),
+    "26.3" to McTarget(
+        minecraft = "26.3",
+        dependency = "~26.3",
+        fabricApi = "0.169.0+26.3",
+        modMenu = "21.0.2",
+        // No 26.3 build exists; this 26.1 one is listed for 26.3 as well.
+        hypixelModApiFabric = "1.0.2+build.1+mc26.1",
+    ),
 )
 
 val mcTarget: String = (findProperty("mcTarget") as String?) ?: "26.1"
